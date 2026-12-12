@@ -58,7 +58,7 @@
   <div class="contenu">
     <p class="marque">Bible 2 Life</p>
     <h1>Politique de confidentialité</h1>
-    <p class="maj">Dernière mise à jour : 22 novembre 2026</p>
+    <p class="maj">Dernière mise à jour : 12 décembre 2026</p>
   </div>
 </header>
 
@@ -111,8 +111,18 @@
       <td>Vérifier que votre abonnement est actif, le restaurer sur un nouvel appareil</td>
     </tr>
     <tr>
+      <td>Blocage d'applications (facultatif)</td>
+      <td>Plage horaire de blocage et, sur Android, applications que vous choisissez de verrouiller. Sur iPhone, Apple ne nous communique pas les applications choisies</td>
+      <td>Verrouiller ces applications tant que votre lecture du jour n'est pas terminée, et retrouver vos réglages sur un nouvel appareil</td>
+    </tr>
+    <tr>
+      <td>Origine de votre inscription</td>
+      <td>La façon dont vous avez connu l'application (par exemple TikTok ou un ami) et, si vous en saisissez un, le code du créateur de contenu qui vous l'a fait découvrir</td>
+      <td>Savoir comment l'application est découverte et rémunérer les créateurs partenaires</td>
+    </tr>
+    <tr>
       <td>Statistiques d'usage (désactivables)</td>
-      <td>Écrans consultés, ouverture de l'application, étapes franchies (inscription, fin de l'onboarding, lecture terminée, affichage de l'offre, achat), modèle d'appareil, version du système et de l'application, langue, identifiant aléatoire propre à l'installation</td>
+      <td>Écrans consultés, ouverture de l'application, étapes franchies (inscription, fin de l'onboarding, lecture terminée, affichage de l'offre, achat, écran de blocage), origine de votre inscription, modèle d'appareil, version du système et de l'application, langue, identifiant aléatoire propre à l'installation</td>
       <td>Comprendre comment l'application est utilisée et l'améliorer</td>
     </tr>
     <tr>
@@ -130,7 +140,9 @@
 <p>Les statistiques d'usage sont rattachées à un identifiant aléatoire généré sur votre appareil, jamais à votre adresse e-mail, à votre prénom ou à votre compte. Elles ne contiennent jamais ce que vous écrivez ni votre état émotionnel. Aucun enregistrement de votre écran n'est effectué. Vous pouvez désactiver ces statistiques à tout moment dans Profil &rsaquo; Statistiques ; plus aucun événement n'est alors envoyé depuis votre appareil.</p>
 
 <h3>Le blocage d'applications</h3>
-<p>La version actuelle de l'application ne propose pas de blocage d'applications et n'utilise pas l'API d'accessibilité d'Android. Si cette fonctionnalité est proposée à nouveau, cette politique sera mise à jour avant sa mise en place et elle ne sera activée qu'avec votre accord explicite.</p>
+<p>À partir de la version 1.2, Bible 2 Life peut verrouiller les applications que vous choisissez tant que votre lecture du jour n'est pas faite. Cette fonctionnalité est facultative : elle n'est activée qu'avec votre accord explicite, après un écran d'explication dans l'application.</p>
+<p><strong>Sur Android</strong>, elle utilise l'API d'accessibilité (AccessibilityService). Ce service sert uniquement à détecter quelle application s'ouvre au premier plan, afin d'afficher l'écran de blocage lorsqu'il s'agit d'une application que vous avez choisi de verrouiller. Il ne lit pas le contenu de vos écrans et ne voit pas ce que vous tapez. Les applications que vous ouvrez ne sont ni enregistrées, ni transmises à nos serveurs ou à des tiers : cette détection est traitée uniquement sur votre téléphone. Seuls vos réglages (applications choisies et plage horaire) sont enregistrés dans votre compte. Vous pouvez désactiver le service à tout moment dans les réglages d'accessibilité de votre téléphone.</p>
+<p><strong>Sur iPhone</strong>, elle utilise Temps d'écran, l'outil d'Apple. Vous choisissez les applications dans la liste affichée par Apple : nous ne savons pas lesquelles vous avez choisies et ne voyons pas ce que vous y faites. Vous pouvez retirer l'autorisation à tout moment dans Réglages &rsaquo; Temps d'écran.</p>
 
 <h3>Un mot sur l'état émotionnel et la confession religieuse</h3>
 <p>L'état émotionnel que vous sélectionnez, votre confession religieuse et le texte que vous écrivez servent uniquement à choisir des passages bibliques pertinents et à formuler un message d'encouragement. Ces éléments ne constituent pas un diagnostic et ne sont pas destinés à être traités comme des données de santé. Nous vous demandons de ne pas partager d'informations médicales, d'informations sur votre vie sexuelle, ni de données concernant d'autres personnes identifiables dans ce champ. Le traitement de votre confession religieuse et, le cas échéant, de toute information sensible que vous choisiriez d'écrire repose sur votre consentement explicite au sens de l'article 9.2.a du RGPD, et vous pouvez le retirer à tout moment en modifiant votre profil, en supprimant l'entrée concernée, ou en supprimant votre compte.</p>
@@ -152,7 +164,7 @@
 <ul>
   <li><strong>Supabase Inc.</strong> (États-Unis, hébergement effectué dans l'Union européenne) : authentification et base de données (compte, profil, journal, collection).</li>
   <li><strong>Google Ireland Limited</strong> : génération des passages et messages personnalisés (API Gemini).</li>
-  <li><strong>RevenueCat, Inc.</strong> (États-Unis) : vérification et suivi du statut de l'abonnement. RevenueCat reçoit l'identifiant interne de votre compte et les informations d'achat transmises par Apple ou Google, jamais votre adresse e-mail ni vos coordonnées bancaires.</li>
+  <li><strong>RevenueCat, Inc.</strong> (États-Unis) : vérification et suivi du statut de l'abonnement. RevenueCat reçoit l'identifiant interne de votre compte, les informations d'achat transmises par Apple ou Google, ainsi que l'origine de votre inscription et le code créateur éventuel, jamais votre adresse e-mail ni vos coordonnées bancaires.</li>
   <li><strong>PostHog, Inc.</strong> (États-Unis, hébergement effectué dans l'Union européenne) : statistiques d'usage anonymes.</li>
 </ul>
 <p>Le paiement de l'abonnement est traité par <strong>Apple</strong> (App Store) ou <strong>Google</strong> (Google Play), qui agissent en tant que responsables de traitement distincts selon leurs propres politiques de confidentialité.</p>
