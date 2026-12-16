@@ -4,9 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Bible 2 Life</title>
-  <meta name="description" content="Lis la Bible chaque jour, selon ce que tu vis." />
+  <meta name="description" content="Des passages de la Bible choisis selon ce que tu vis, et tes apps bloquées tant que tu n'as pas fait ta lecture du jour." />
   <meta property="og:title" content="Bible 2 Life" />
-  <meta property="og:description" content="Lis la Bible chaque jour, selon ce que tu vis." />
+  <meta property="og:description" content="Des passages de la Bible choisis selon ce que tu vis, et tes apps bloquées tant que tu n'as pas fait ta lecture du jour." />
   <meta property="og:image" content="https://bible2life.app/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Bible 2 Life" />
-  <meta name="twitter:description" content="Lis la Bible chaque jour, selon ce que tu vis." />
+  <meta name="twitter:description" content="Des passages de la Bible choisis selon ce que tu vis, et tes apps bloquées tant que tu n'as pas fait ta lecture du jour." />
   <meta name="twitter:image" content="https://bible2life.app/og-image.png" />
   <meta name="theme-color" content="#fdf3f1" />
   <link rel="icon" href="favicon.ico" sizes="any" />
@@ -50,23 +50,32 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 1rem 1rem 6rem;
+      padding: 1.5rem 1rem 7.5rem;
     }
     .copy { width: 100%; }
     h1 {
       margin: 0 0 .5rem;
-      font-size: 3rem;
+      font-size: 2.5rem;
       font-weight: 600;
       line-height: 1.1;
       letter-spacing: -.02em;
     }
     h1 .hl { color: var(--accent); font-weight: 700; }
     .sub {
-      margin: 0 0 3rem;
+      margin: 0 0 1.75rem;
       font-size: 1.25rem;
+      line-height: 1.4;
       color: var(--soft);
     }
     .sub .hl { color: var(--accent); }
+    .points { list-style: none; margin: 0 0 2rem; padding: 0; display: grid; gap: 1rem; }
+    .points li { display: flex; gap: .85rem; align-items: flex-start; line-height: 1.45; color: var(--soft); }
+    .points b { display: block; font-weight: 600; color: var(--ink); }
+    .points svg {
+      flex: none; width: 2.5rem; height: 2.5rem; padding: .55rem; border-radius: .8rem; background: #f6dad7;
+      fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+    }
+    .trial { margin: 1rem 0 0; font-size: .95rem; color: var(--muted); text-align: center; }
     .badges-wrap { display: flex; align-items: center; justify-content: center; }
     .badges {
       display: flex;
@@ -114,22 +123,24 @@
 
     @media (min-width: 640px) {
       .page { padding: 2rem 2rem 6rem; }
-      h1 { font-size: 3.75rem; margin-bottom: .75rem; }
-      .sub { margin-bottom: 3.5rem; }
+      h1 { font-size: 3.3rem; margin-bottom: .75rem; }
+      .sub { margin-bottom: 2rem; }
+      .points { margin-bottom: 2.25rem; font-size: 1.05rem; }
+      .trial { text-align: left; }
       .badges-wrap { justify-content: flex-start; }
       .badges img { width: 220px; }
       .video-box { max-width: 24rem; }
     }
     @media (min-width: 768px) {
-      h1 { font-size: 4rem; }
-      .sub { font-size: 1.875rem; }
+      h1 { font-size: 3.3rem; }
+      .sub { font-size: 1.6rem; }
       .badges img { width: 250px; }
       .video-box { max-width: 28rem; }
     }
     @media (min-width: 1024px) {
       .page { flex-direction: row; }
       .copy { max-width: 46rem; margin-right: 4rem; }
-      h1 { font-size: 4.6rem; }
+      h1 { font-size: 3.3rem; }
       .video-card { width: 350px; margin-top: 0; }
       .video-box { max-width: 100%; }
     }
@@ -139,7 +150,21 @@
   <main class="page">
     <div class="copy">
       <h1 data-en="Going through something?<br /><span class=&quot;hl&quot;>God has a word for&nbsp;you</span>">Tu traverses quelque chose.<br /><span class="hl">Dieu a une parole pour&nbsp;toi</span></h1>
-      <div class="sub" data-en="share how you feel, get the passage&nbsp;you&nbsp;<span class=&quot;hl&quot;>need</span>">dis ce que tu ressens, reçois le passage qu'il&nbsp;te&nbsp;<span class="hl">faut</span></div>
+      <div class="sub" data-en="Read it before Instagram and&nbsp;TikTok: your&nbsp;apps stay&nbsp;<span class=&quot;hl&quot;>locked</span> until&nbsp;you&nbsp;do.">Lis-la avant Instagram et&nbsp;TikTok&nbsp;: tes&nbsp;apps restent <span class="hl">bloquées</span> jusqu'à&nbsp;ta&nbsp;lecture.</div>
+      <ul class="points">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.500-4.600-7.500-10.200A4.300 4.300 0 0 1 12 7.200a4.300 4.300 0 0 1 7.500 2.600C19.500 15.400 12 20 12 20z"/></svg>
+          <span data-en="<b>Passages chosen for you</b> Say how you feel and what you're going through."><b>Des passages choisis pour toi</b> Dis ce que tu ressens et ce que tu traverses.</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.500"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+          <span data-en="<b>The Bible before scrolling</b> You pick the apps to lock. Finish today's reading and they open."><b>La Bible avant le scroll</b> Tu choisis les apps à bloquer. Ta lecture finie, elles s'ouvrent.</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M9.500 10.500h5"/></svg>
+          <span data-en="<b>A verse on your home screen</b> With the widget, on iPhone and Android."><b>Un verset sur ton écran d'accueil</b> Avec le widget, sur iPhone et Android.</span>
+        </li>
+      </ul>
       <div class="badges-wrap">
         <div class="badges">
           <a href="https://apps.apple.com/fr/app/id6811401819">
@@ -150,11 +175,12 @@
           </a>
         </div>
       </div>
+      <p class="trial" data-en="7 days free, then a subscription. Cancel anytime.">7 jours gratuits, puis abonnement. Résiliable à tout moment.</p>
     </div>
 
     <div class="video-card">
       <div class="video-box">
-        <video src="demo.mp4" poster="poster.jpg" autoplay loop muted playsinline></video>
+        <video src="demo.mp4?v=2" poster="poster.jpg" autoplay loop muted playsinline></video>
       </div>
     </div>
 
@@ -175,7 +201,7 @@
       if (lang.indexOf('fr') === 0) return;
       document.documentElement.lang = 'en';
       document.title = 'Bible 2 Life';
-      document.querySelector('meta[name="description"]').setAttribute('content', "Read the Bible every day, for what you're going through.");
+      document.querySelector('meta[name="description"]').setAttribute('content', "Bible passages chosen for what you're going through, and your apps stay locked until you've done today's reading.");
       document.querySelectorAll('[data-en]').forEach(function (el) { el.innerHTML = el.getAttribute('data-en'); });
       document.querySelectorAll('[data-en-alt]').forEach(function (el) { el.alt = el.getAttribute('data-en-alt'); });
       // The store pages follow the visitor's own store country anyway; drop the /fr/ path.
